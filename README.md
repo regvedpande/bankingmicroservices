@@ -1,8 +1,21 @@
+![Banking Services — DISTRIBUTED SERVICE STUDY](docs/portfolio/cover.svg)
+
 # Banking Services | Discovery & Transactions
 
-**Java · Spring Boot · Eureka · Kafka**
+`Java` &nbsp; `Spring Boot` &nbsp; `Eureka` &nbsp; `Kafka`
 
 A service-oriented banking learning project with transaction handling, user workflows, security configuration and a discovery server.
+
+[Start here](#start-here) · [Table of Contents](#table-of-contents) · [Overview](#overview) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Learning project | What to explore |
+| :--- | :--- |
+| **Eureka discovery** | User workflows |
+| **Transaction handling** | See the implementation and project-specific notes below. |
 
 ## Start here
 
@@ -10,14 +23,14 @@ Launch discovery first, then the banking service with its required development i
 
 | Code & documentation | Where to start |
 | --- | --- |
-| Core entry point | [banking-system](banking-system/banking-system) |
-| Additional reference | [discovery-server](discovery-server/discovery-server) |
+| Start with | [banking-system](banking-system/banking-system) |
+| Reference | [discovery-server](discovery-server/discovery-server) |
 
 > Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
 
 ---
 
-## Detailed project notes
+## Implementation guide
 
 This repository contains a **microservices-based** banking application along with a **Eureka Discovery Server**. The goal is to demonstrate how multiple Spring Boot services can register with Eureka and communicate with each other in a scalable, maintainable architecture.
 
@@ -226,10 +239,13 @@ This repository contains a **microservices-based** banking application along wit
 ## Contact
 
 - **GitHub**: [regvedpande](https://github.com/regvedpande)  
-- **Email**: regregd@outlook.com
 
 Feel free to reach out if you have any questions or suggestions!
 
 ---
 
 **Happy Coding!** If you find this project useful, please consider giving it a star on [GitHub](https://github.com/regvedpande/bankingmicroservices).
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
