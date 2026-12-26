@@ -1,5 +1,23 @@
+# Banking Services | Discovery & Transactions
 
-# Banking Microservices
+**Java · Spring Boot · Eureka · Kafka**
+
+A service-oriented banking learning project with transaction handling, user workflows, security configuration and a discovery server.
+
+## Start here
+
+Launch discovery first, then the banking service with its required development infrastructure. No real money or banking network is involved.
+
+| Code & documentation | Where to start |
+| --- | --- |
+| Core entry point | [banking-system](banking-system/banking-system) |
+| Additional reference | [discovery-server](discovery-server/discovery-server) |
+
+> Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
+
+---
+
+## Detailed project notes
 
 This repository contains a **microservices-based** banking application along with a **Eureka Discovery Server**. The goal is to demonstrate how multiple Spring Boot services can register with Eureka and communicate with each other in a scalable, maintainable architecture.
 
